@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
+<title>金運覚醒祈祷と金龍珠</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;800&family=Shippori+Mincho+B1:wght@700;800&display=swap">
+<style>
+
+:root{
+  --paper:#fbf8f3;
+  --card:#ffffff;
+  --ink:#1f2340;
+  --sub:#4a4f6a;
+  --navy:#16204a;
+  --gold:#a8822f;
+  --gold-bg:#f6eedb;
+  --rose:#b8576a;
+  --rose-bg:#fbe9ec;
+  --line:#e6dfd1;
+  --mist:#e8ecf6;
+  --display:"Noto Sans JP","Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic","Meiryo",sans-serif;
+  --body:"Noto Sans JP","Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic","Meiryo",sans-serif;
+  color-scheme:light;
+}
+html{background:var(--paper)}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.9;letter-spacing:.02em}
+h1,h2,h3{font-family:var(--display);font-weight:800;margin:0;text-wrap:balance;letter-spacing:.04em;line-height:1.5}
+p{margin:0}
+rt{font-family:var(--body);font-weight:500;font-size:.4em;letter-spacing:0;color:var(--gold)}
+.inner{max-width:36rem;margin:0 auto;padding-left:max(18px,env(safe-area-inset-left,0px));padding-right:max(18px,env(safe-area-inset-right,0px))}
+
+
+.hero{background:var(--navy) url("images/bg.jpg") center 30% / cover;color:#fff;text-align:center}
+.hero .inner{padding-block:3.2rem 3rem;display:flex;flex-direction:column;gap:1rem;background:linear-gradient(180deg,rgba(14,20,52,.25),rgba(14,20,52,.55))}
+.hero .kicker{font-size:.85rem;letter-spacing:.25em;color:#ecd9a8}
+.hero h1{font-size:clamp(1.75rem,7vw,2.4rem)}
+.hero p.lead{font-size:1rem;line-height:1.9;color:#fff}
+.hero .sign{font-family:var(--display);letter-spacing:.3em;color:#ecd9a8}
+
+main .inner{display:flex;flex-direction:column;gap:3.4rem;padding-block:2.8rem 4rem}
+section{display:flex;flex-direction:column;gap:1.2rem}
+h2{font-size:1.45rem;text-align:center;color:var(--navy)}
+h2 .en{display:block;font-family:var(--body);font-weight:700;font-size:.8rem;letter-spacing:.25em;color:var(--gold);margin-bottom:.2rem}
+.big{font-weight:700;color:var(--navy)}
+
+
+.why{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1.3rem;display:flex;flex-direction:column;gap:.8rem}
+.why h3{font-size:1.15rem;color:var(--navy)}
+.dots{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:.55rem}
+.dots li{display:grid;grid-template-columns:1.1rem 1fr;gap:.4rem}
+.dots li::before{content:"";width:7px;height:7px;margin-top:.8em;background:var(--gold);transform:rotate(45deg)}
+.limited{background:var(--rose-bg);border-radius:14px;padding:1.2rem 1.3rem;display:flex;flex-direction:column;gap:.6rem}
+.limited .ttl{font-weight:700;color:var(--rose);text-align:center}
+.limited .dots li::before{background:var(--rose)}
+
+
+.duo{display:flex;flex-direction:column;gap:.9rem}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1.2rem 1.3rem;display:flex;flex-direction:column;gap:.4rem}
+.box h3{font-size:1.15rem;color:var(--navy)}
+.box .role{display:inline-block;align-self:flex-start;font-size:.85rem;font-weight:700;color:var(--rose);background:var(--rose-bg);border-radius:999px;padding:.05rem .8rem}
+.plus{text-align:center;font-size:1.5rem;color:var(--gold);line-height:1}
+.result{background:var(--gold-bg);border-radius:14px;padding:1.1rem 1.2rem;text-align:center;font-weight:700;color:var(--navy)}
+
+
+.stones{display:flex;flex-direction:column;gap:.8rem}
+.stone{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1rem 1.2rem}
+.stone .tag{font-size:.85rem;font-weight:700;color:var(--gold)}
+.stone h3{font-size:1.15rem;color:var(--navy)}
+.stone p{font-size:.95rem;color:var(--sub);line-height:1.8}
+
+
+ol.steps{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:1rem;counter-reset:s}
+ol.steps li{counter-increment:s;display:grid;grid-template-columns:2.4rem 1fr;gap:.9rem;align-items:start}
+ol.steps li>div{min-width:0}
+ol.steps li::before{content:counter(s);font-family:var(--display);font-weight:800;color:#fff;background:var(--navy);width:2.4rem;height:2.4rem;border-radius:50%;display:grid;place-items:center}
+ol.steps b{display:block;font-size:1.05rem;color:var(--navy)}
+ol.steps span{font-size:.95rem;color:var(--sub)}
+.note{font-size:.95rem;color:var(--sub);text-align:center}
+.note strong{color:var(--rose)}
+
+
+.photo{position:relative;margin:0 -.3rem;border-radius:16px;padding:6px;background:radial-gradient(120% 90% at 50% 0%,#ffffff 0%,var(--mist) 70%,#d9dff0 100%);box-shadow:0 8px 24px rgba(22,32,74,.10)}
+.photo .frame{border:1px solid rgba(168,130,47,.55);border-radius:12px;overflow:hidden}
+.photo img{display:block;width:100%;height:auto}
+.photo .spark{position:absolute;color:var(--gold);font-size:1rem;line-height:1}
+.photo .s1{top:4px;left:8px}.photo .s2{top:4px;right:8px}.photo .s3{bottom:4px;left:8px}.photo .s4{bottom:4px;right:8px}
+.photo figcaption{text-align:center;font-family:var(--display);font-weight:700;font-size:.95rem;color:var(--navy);padding-top:.5rem;letter-spacing:.1em}
+.disclaimer{font-size:.85rem;color:var(--sub);background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.8rem 1rem;line-height:1.8}
+
+
+.plans{display:flex;flex-direction:column;gap:1.4rem}
+.plan{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:1.5rem 1.3rem;display:flex;flex-direction:column;gap:.9rem}
+.plan.best{border:2px solid var(--gold);box-shadow:0 10px 30px rgba(168,130,47,.16)}
+.badges{display:flex;flex-wrap:wrap;gap:.5rem}
+.badge{font-size:.85rem;font-weight:700;border-radius:999px;padding:.1rem .85rem;color:#fff;background:var(--navy)}
+.badge.gold{background:var(--gold)}
+.badge.rose{background:var(--rose)}
+.plan .type{font-size:.9rem;font-weight:700;color:var(--gold)}
+.plan h3{font-size:1.4rem;color:var(--navy)}
+.plan h3 .plus2{display:block;font-size:.85em}
+.plan .catch{font-family:var(--display);font-weight:700;color:var(--rose);font-size:1.02rem}
+.incl{background:var(--paper);border-radius:12px;padding:.9rem 1rem;display:flex;flex-direction:column;gap:.35rem}
+.incl .lbl{font-size:.85rem;font-weight:700;color:var(--sub)}
+.incl ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:.3rem}
+.incl li{display:grid;grid-template-columns:1.2rem 1fr;gap:.3rem;font-size:.97rem}
+.incl li::before{content:"✓";color:var(--gold);font-weight:700}
+.incl li.only{color:var(--rose);font-weight:700}
+.incl li.only::before{color:var(--rose)}
+.price{display:flex;flex-direction:column;align-items:center;gap:.2rem;padding-top:.3rem;font-variant-numeric:tabular-nums}
+.price .was{font-size:.95rem;color:var(--sub)}
+.price .was s{text-decoration-thickness:1.5px}
+.price .now{font-family:var(--display);font-weight:800;font-size:2.4rem;color:var(--rose);line-height:1.2}
+.price .now small{font-size:1rem;margin-right:.3rem;color:var(--ink);font-family:var(--body);font-weight:700}
+.price .now em{font-style:normal;font-size:1.1rem}
+.price .save{font-size:.9rem;font-weight:700;color:var(--gold);background:var(--gold-bg);border-radius:999px;padding:.05rem .9rem}
+.price .split{margin-top:.35rem;font-size:.92rem;color:var(--ink)}
+.price .split strong{font-family:var(--display);font-size:1.15rem;color:var(--rose)}
+.compare{overflow-x:auto}
+.compare table{width:100%;border-collapse:collapse;font-size:.92rem;background:var(--card);border-radius:12px;overflow:hidden}
+.compare th,.compare td{padding:.6rem .45rem;text-align:center;border-bottom:1px solid var(--line)}
+.compare th{font-family:var(--display);color:var(--navy);font-size:.95rem}
+.compare td:first-child,.compare th:first-child{text-align:left;color:var(--sub);font-weight:700}
+.compare .on{color:var(--gold);font-weight:700}
+.compare .off{color:#b9b4a8}
+.compare .col3{background:var(--gold-bg)}
+
+
+.giftgroup{display:flex;flex-direction:column;gap:.8rem}
+.giftgroup .ghead{font-weight:700;color:var(--navy);text-align:center}
+.gift{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem}
+.gift h3{font-size:1.15rem;color:var(--navy)}
+.gift .val{font-size:.9rem;font-weight:700;color:var(--gold)}
+
+
+.talks{display:flex;flex-direction:column;gap:1.6rem}
+.talk{background:linear-gradient(180deg,var(--mist),#f3f1f8);border-radius:18px;padding:1rem .9rem 1.2rem;display:flex;flex-direction:column;gap:.8rem}
+.talk .who{align-self:center;font-size:.9rem;font-weight:700;color:var(--navy);background:#fff;border:1px solid var(--line);border-radius:999px;padding:.15rem 1rem}
+.talk .from{max-width:88%}
+.talk .from a{display:block}
+.talk .from:has(a){max-width:100%}
+.talk .from img{display:block;width:100%;height:auto;border-radius:16px;box-shadow:0 4px 14px rgba(22,32,74,.10)}
+.reply{display:flex;gap:.6rem;align-items:flex-start;justify-content:flex-end}
+.reply .icon{flex:none;width:44px;height:44px;border-radius:50%;object-fit:cover;border:2px solid #fff;box-shadow:0 2px 8px rgba(22,32,74,.15);order:2}
+.reply .rbody{min-width:0;max-width:82%;display:flex;flex-direction:column;gap:.2rem;align-items:flex-end;order:1}
+.reply .rname{font-size:.8rem;font-weight:700;color:var(--gold)}
+.reply .bubble{background:var(--navy);color:#fff;border-radius:16px;padding:.8rem 1rem;font-size:.95rem;line-height:1.85}
+
+
+.cta{background:var(--navy);color:#fff;border-radius:18px;padding:1.8rem 1.3rem;text-align:center;display:flex;flex-direction:column;gap:1rem}
+.cta h2{color:#fff}
+.cta h2 .en{color:#ecd9a8}
+.cta p{color:#fff}
+.copy{display:flex;flex-direction:column;gap:.6rem}
+.copy button{font-family:var(--body);font-size:1rem;font-weight:700;color:var(--navy);background:#fff;border:0;border-radius:999px;padding:.75rem 1rem;cursor:pointer}
+.copy button:hover{background:#f6eedb}
+.copy button:focus-visible{outline:3px solid #ecd9a8;outline-offset:2px}
+.toast{min-height:1.5em;font-size:.92rem;color:#ecd9a8}
+.cta .small{font-size:.88rem;color:#d9dcea}
+.talk .from .msg{background:#fff;border-radius:16px;padding:.75rem 1rem;font-size:.93rem;line-height:1.75;color:#33313b;box-shadow:0 4px 14px rgba(22,32,74,.10)}
+.vhead{font-weight:700;color:var(--navy);text-align:center;margin-top:.6rem}
+footer{text-align:center;font-size:.85rem;color:var(--sub);padding:0 18px 2.5rem}
+.nw{display:inline-block}
+p,li,.bubble,.disclaimer,.note{text-wrap:pretty}
+body{line-break:strict}
+h1,h2,h3{word-break:auto-phrase}
+.limited .ttl,.plan .catch,.gift h3,.cta .small,footer{text-wrap:balance}
+@media (max-width:380px){body{font-size:16px}.price .now{font-size:2.1rem}}
+
+
+.hero .byline{display:flex;flex-direction:column;align-items:center;gap:.45rem;margin-top:.3rem}
+.hero .avatar{width:88px;height:88px;border-radius:50%;object-fit:cover;border:2px solid #ecd9a8;box-shadow:0 6px 22px rgba(0,0,0,.35)}
+.hero .byline .sign{margin:0}
+.signature{display:flex;align-items:center;justify-content:flex-end;gap:.7rem;margin-top:.6rem}
+.signature img{width:52px;height:52px;border-radius:50%;object-fit:cover;border:2px solid #fff;box-shadow:0 4px 14px rgba(24,32,76,.18)}
+.signature p{margin:0;font-family:var(--display);font-weight:800;letter-spacing:.3em;color:var(--navy)}
+
+
+body{color:#2a2d3e;font-weight:400;-webkit-font-smoothing:auto}
+h1,h2,h3{font-weight:700;letter-spacing:.03em}
+
+
+:root{--paper:#fcf8ee;--card:#fffdf8;--ink:#2b1a10;--sub:#5f4a39;--navy:#4a1a12;--gold:#86600f;--gold-bg:#f7ebc9;--rose:#a3261f;--rose-bg:#fbeee0;--line:#e3cf9c;--mist:#f5e7c4;--display:"Shippori Mincho B1","Hiragino Mincho ProN","Yu Mincho",serif}
+body{color:#33231a}
+.hero{background:#dcb45c url("images/cover.jpg") center 18%/cover;color:#2b1208}
+.plate{background:rgba(255,250,236,.93);border:1px solid #b98d34;border-radius:16px;padding:1.4rem 1.1rem;display:flex;flex-direction:column;gap:.8rem;width:100%;box-sizing:border-box;box-shadow:0 12px 34px rgba(60,30,4,.3)}
+.fine{font-size:.88rem;color:var(--sub)}.box p.role{margin:0}
+.hero .inner{background:none;padding-block:2.6rem 2.8rem;gap:1.1rem;align-items:center}
+.hero .avatar{width:min(52vw,200px);height:auto;aspect-ratio:1;border:4px solid #fff6dc;box-shadow:0 0 0 1px #8a6418,0 14px 34px rgba(74,40,6,.38)}
+.hero .kicker{color:#3a0f09;background:rgba(255,250,236,.9);border-radius:999px;padding:.2rem 1.1rem;font-weight:700;letter-spacing:.14em}
+.hero h1{font-size:clamp(1.9rem,8vw,2.6rem);font-weight:800;color:#3a0f09}
+.hero p.lead{color:#2b1208;font-weight:500}
+.hero .sign{color:#3a0f09;font-weight:800;font-size:1.2rem;margin:0}
+h2{font-size:1.6rem}
+.crest{background:linear-gradient(rgba(62,10,4,.42),rgba(62,10,4,.42)),url("images/bg.jpg") center 24%/cover #8e1a12;border-radius:12px;border:1px solid #b98d34;display:grid;place-items:center;padding:4rem 1rem}
+.crest span{font-family:var(--display);font-weight:800;font-size:3.4rem;letter-spacing:.22em;margin-right:-.22em;line-height:1.2;color:#fff3cf;text-shadow:0 2px 14px rgba(40,4,0,.85)}
+.photo{background:var(--gold-bg);box-shadow:0 8px 24px rgba(120,80,10,.16)}
+.plan{box-shadow:0 8px 26px rgba(120,80,10,.08)}
+.plan.best{border:2px solid #b98d34;background:linear-gradient(180deg,#fffaf0,#fff3d6)}
+.plan.best .incl{background:#fffdf6}
+.badge{background:#5f4a39}
+.price .now{display:flex;flex-direction:column;align-items:center}
+.price .now small{margin:0;font-size:.9rem}
+.talk{background:var(--gold-bg)}
+.talk .from{max-width:100%}
+.reply .bubble{background:#4a1a12}
+.cta{background:linear-gradient(rgba(58,12,6,.86),rgba(58,12,6,.9)),url("images/bg.jpg") center/cover #4a1a12}
+.cta h2,.cta p{color:#fff8e6}.cta h2 .en,.toast{color:#f0d68e}
+.cta .small{color:#f3e4c4}
+.copy button{color:#3a0f09;background:#f3d98f}.copy button:hover{background:#fbe9b4}
+.copy button:focus-visible{outline-color:#fff}
+.signature p{color:#4a1a12}
+</style></head><body>
+<header class="hero"><div class="inner">
+<p class="kicker">鑑定を受けた方だけのご案内</p>
+<img class="avatar" src="images/saki_icon.jpg" alt="さき" width="200" height="200">
+<div class="plate"><h1>金運覚醒祈祷と<br><ruby>金龍珠<rt>きんりゅうじゅ</rt></ruby></h1>
+<p class="lead">祈祷で、豊かさの流れを結び直し、<br>金龍珠で、整った心を守り続ける。<br>鑑定書でお伝えした未来へ進むための、<br>わたしからのお手伝いでございます。</p>
+<p class="sign">さき</p></div></div></header>
+<main><div class="inner">
+<section aria-labelledby="a"><h2 id="a"><span class="en">ABOUT</span>金龍珠について</h2>
+<p>金龍珠は、鑑定書でお伝えした、あなた様専用のパワーストーンの名前でございます。龍は古くから、水と豊かさをつかさどる存在として敬われ、その手には願いを叶える宝の珠を持つと伝えられてきました。その珠にちなんだ名前でございます。腕に着けられるお守りに仕立てて、お届けいたします。</p>
+<div class="why"><h3>なぜ、いま「石の力」なのか</h3>
+<p>まじめに働いてこられた方ほど、お金の不安を誰にも言えず、ご自分の胸の内だけに溜めてしまいがちでございます。その不安は、ご自分の価値まで小さく見せてしまいます。</p>
+<ul class="dots"><li><span>石は古くから、祈りを留めて身に着ける「お守り」として大切にされてきました。</span></li>
+<li><span>鑑定書でお伝えした守護石、ルチルクォーツ・シトリン・水晶を中心に、ひとつに組み合わせてお作りします。</span></li>
+<li><span>その石に、鑑定書でお伝えした守護神の光を留めます。不安に飲まれそうなとき、手首の石に触れて、お守りの言葉を思い出してくださいませ。</span></li></ul></div>
+<div class="limited"><p class="ttl"><span class="nw">【期間限定・特別価格】</span><span class="nw">でご案内しています</span></p><p>鑑定を受けた方の中でも、とくに今、豊かさの流れが動こうとしている方にだけお送りしています。</p>
+<ul class="dots"><li><span>お金の不安に胸を痛める毎日から抜け出し、心穏やかに過ごしたい</span></li>
+<li><span>ご自分の仕事や力の価値を、ご自分で認められるようになりたい</span></li>
+<li><span>ふさわしい対価を、安心して受け取れるようになりたい</span></li></ul></div></section>
+<section aria-labelledby="b"><h2 id="b"><span class="en">PLANS</span>四つのプラン</h2><div class="plans"><article class="plan"><figure class="photo"><div class="frame"><img src="images/stone_fukuakari.jpg" alt="福灯の金龍珠のイメージ画像"></div></figure>
+<div class="badges"><span class="badge ">人気No.2</span></div>
+<p class="type">金龍珠のみ</p>
+<h3><ruby>福灯<rt>ふくあかり</rt></ruby>の金龍珠</h3>
+<p class="catch"><span class="nw">先の見えない夜に、</span><span class="nw">手もとを照らす金の灯り</span></p>
+<p>お金のことを考えて眠れない夜や、ご自分の価値を小さく見てしまう日に、心を静めて、落ち着きを取り戻すためのお守りでございます。金の灯りのように、あなた様の手もとをあたたかく照らし続けます。</p>
+<div class="incl"><p class="lbl">含まれるもの</p><ul><li><span>福灯の金龍珠</span></li><li><span>特典：清めの水晶床（浄化用さざれ水晶）</span></li><li><span>特典：豊穣の祈り音（ヒーリング音源）</span></li></ul></div>
+<div class="price"><p class="was">通常 <s>84,800円</s></p><p class="now"><small>特別価格</small><span>34,800<em>円</em></span></p><p class="save">50,000円おトク</p><p class="split">3回分割なら　1回 <strong>11,600</strong>円 × 3回</p></div>
+</article><article class="plan"><figure class="photo"><div class="frame"><img src="images/stone_mimusubi.jpg" alt="実結の金龍珠のイメージ画像"></div></figure>
+<div class="badges"><span class="badge gold">人気No.1</span></div>
+<p class="type">祈祷＋金龍珠のセット</p>
+<h3><ruby>実結<rt>みむすび</rt></ruby>の金龍珠<span class="plus2">＋ 金運覚醒祈祷</span></h3>
+<p class="catch"><span class="nw">滞っていた豊かさの流れを、</span><span class="nw">もう一度、実りへと結ぶ</span></p>
+<p>祈祷で、お金の入り口に溜まった不安や悔しさを浄化し、豊かさの流れを結び直します。そして金龍珠が、整った心を日々の揺れから守ります。鑑定書でお伝えした、内と外の両方から整えるプランでございます。</p>
+<div class="incl"><p class="lbl">含まれるもの</p><ul><li><span>金運覚醒祈祷（浄化の祈り・結実の祈り）</span></li><li><span>実結の金龍珠</span></li><li><span>特典：祈祷のご報告書</span></li><li><span>特典：清めの水晶床（浄化用さざれ水晶）</span></li><li><span>特典：豊穣の祈り音（ヒーリング音源）</span></li></ul></div>
+<div class="price"><p class="was">通常 <s>120,000円</s></p><p class="now"><small>特別価格</small><span>49,800<em>円</em></span></p><p class="save">70,200円おトク</p><p class="split">3回分割なら　1回 <strong>16,600</strong>円 × 3回</p></div>
+</article><article class="plan best"><figure class="photo"><div class="frame"><img src="images/stone_amatobira.jpg" alt="天扉の金龍珠のイメージ画像"></div></figure>
+<div class="badges"><span class="badge gold">満足度No.1</span></div>
+<p class="type">祈祷＋金龍珠の深いセット</p>
+<h3><ruby>天扉<rt>あまとびら</rt></ruby>の金龍珠<span class="plus2">＋ 金運覚醒・統合祈祷</span></h3>
+<p class="catch"><span class="nw">豊かさの扉を、</span><span class="nw">あなた様の手でひらく</span></p>
+<p>浄化の祈り、結実の祈りに、<span class="big">天命の祈り</span>を重ねて一つに統合した、さきの祈祷の中でいちばん深い祈祷でございます。鑑定書でお伝えした、ご自分の価値を小さく見てしまう思い込みの根にまで、祈りを届けます。</p><p>さらにこの金龍珠には、守護神のさらに上におられる高次の存在、<span class="big">金龍神の光</span>を、祈りを重ねて留めてまいります。</p>
+<div class="incl"><p class="lbl">含まれるもの</p><ul><li><span>金運覚醒・統合祈祷（浄化の祈り・結実の祈り・天命の祈り）</span></li><li><span>天扉の金龍珠</span></li><li class=only><span>金龍神の光を留める祈り</span></li><li><span>特典：祈祷のご報告書</span></li><li><span>特典：清めの水晶床（浄化用さざれ水晶）</span></li><li><span>特典：豊穣の祈り音（ヒーリング音源）</span></li><li class=only><span>特典：霊視アフター鑑定 1回</span></li></ul></div>
+<div class="price"><p class="was">通常 <s>189,800円</s></p><p class="now"><small>特別価格</small><span>79,800<em>円</em></span></p><p class="save">110,000円おトク</p><p class="split">3回分割なら　1回 <strong>26,600</strong>円 × 3回</p></div>
+</article><article class="plan best"><figure class="photo"><div class="frame"><img src="images/stone_ryuo.jpg" alt="龍王の金龍珠のイメージ画像"></div></figure>
+<div class="badges"><span class="badge rose">最上位プラン</span></div>
+<p class="type">祈祷＋金龍珠＋30日間の伴走</p>
+<h3><ruby>龍王<rt>りゅうおう</rt></ruby>の金龍珠<span class="plus2">＋ 金運覚醒・統合祈祷＋30日間チャット</span></h3>
+<p class="catch"><span class="nw">龍神の頂に立つ光と、</span><span class="nw">さきが伴走する三十日</span></p>
+<p>「天扉」のすべてに、<span class="big">さきと直接やりとりできる30日間のチャット</span>を加えた、最上位のプランでございます。</p><p>この金龍珠には、金龍神をはじめ、すべての龍神を束ねる頂点の存在、<span class="big">龍王の光</span>を留めてまいります。四つのプランの中で、龍王の光を宿すのは、この一本だけでございます。</p><p>値段のつけ方に迷った日、お金の不安で心が揺れた夜、次の一歩を決めたいとき。その時々のご相談に、わたしが波動を視ながら文章でお答えし、鑑定書でお伝えした歩みを、ひとつずつご一緒に進めてまいります。</p>
+<div class="incl"><p class="lbl">含まれるもの</p><ul><li class=only><span>さきとの30日間チャット（このプランだけ）</span></li><li><span>金運覚醒・統合祈祷（浄化の祈り・結実の祈り・天命の祈り）</span></li><li><span>龍王の金龍珠</span></li><li class=only><span>龍王の光を留める祈り（このプランだけ）</span></li><li><span>金龍神の光を留める祈り</span></li><li><span>特典：祈祷のご報告書</span></li><li><span>特典：清めの水晶床（浄化用さざれ水晶）</span></li><li><span>特典：豊穣の祈り音（ヒーリング音源）</span></li><li><span>特典：霊視アフター鑑定 1回</span></li></ul></div>
+<div class="price"><p class="now"><small>鑑定を受けた方だけの価格</small><span>148,000<em>円</em></span></p><p class="split">3回分割なら　初回 <strong>49,334</strong>円<br>2・3回目 <strong>49,333</strong>円</p></div>
+</article></div>
+<p class="note"><strong>分割払い</strong>もお選びいただけます。</p>
+<p class="note">石は一本ずつ手作業で仕上げるため、<br><strong>月に3本まで</strong>しかお作りできません。</p>
+<div class="box"><h3>30日間チャットについて</h3><p class="role">「龍王」だけ</p>
+<ul class="dots"><li><span>期間は、ご案内をお送りした日から30日間でございます。</span></li><li><span>ご相談は、1日1通まで。翌日までに、さきが文章でお答えいたします。</span></li><li><span>お金のご不安、お仕事の迷い、気持ちの揺れなど、どんなことでもお書きくださいませ。</span></li></ul>
+<p class="fine">※投資の銘柄、借入、税金、法律、医療の判断はお答えできません。専門の窓口へご相談くださいませ。</p></div>
+<p class="disclaimer">※画像はイメージです。金龍珠は、お一人お一人の波動に合わせてお作りするため、実際にお届けする石の種類・色・形は、画像とは異なります。<br>※祈祷と金龍珠は、心を整え、日々の行動を支えるためのものです。収入や売上の増加、当選などをお約束するものではございません。</p>
+<div class="compare"><table><thead><tr><th></th><th>福灯</th><th>実結</th><th>天扉</th><th class="col3">龍王</th></tr></thead><tbody><tr><td>金龍珠</td><td class="on">✓</td><td class="on">✓</td><td class="on">✓</td><td class="on col3">✓</td></tr><tr><td>清めの水晶床</td><td class="on">✓</td><td class="on">✓</td><td class="on">✓</td><td class="on col3">✓</td></tr><tr><td>豊穣の祈り音</td><td class="on">✓</td><td class="on">✓</td><td class="on">✓</td><td class="on col3">✓</td></tr><tr><td>浄化の祈り</td><td class="off">―</td><td class="on">✓</td><td class="on">✓</td><td class="on col3">✓</td></tr><tr><td>結実の祈り</td><td class="off">―</td><td class="on">✓</td><td class="on">✓</td><td class="on col3">✓</td></tr><tr><td>祈祷のご報告書</td><td class="off">―</td><td class="on">✓</td><td class="on">✓</td><td class="on col3">✓</td></tr><tr><td>天命の祈り</td><td class="off">―</td><td class="off">―</td><td class="on">✓</td><td class="on col3">✓</td></tr><tr><td>金龍神の光</td><td class="off">―</td><td class="off">―</td><td class="on">✓</td><td class="on col3">✓</td></tr><tr><td>アフター鑑定</td><td class="off">―</td><td class="off">―</td><td class="on">1回</td><td class="on col3">1回</td></tr><tr><td>龍王の光</td><td class="off">―</td><td class="off">―</td><td class="off">―</td><td class="on col3">✓</td></tr><tr><td>30日間チャット</td><td class="off">―</td><td class="off">―</td><td class="off">―</td><td class="on col3">✓</td></tr></tbody></table></div></section>
+<section aria-labelledby="c"><h2 id="c"><span class="en">GIFTS</span>特典（すべて無料）</h2>
+<div class="giftgroup"><p class="ghead">すべてのプランに</p>
+<div class="gift"><h3><span class="nw">清めの水晶床</span><span class="nw">（浄化用さざれ水晶）</span></h3><p class="val">通常 5,000円相当</p><p>石を休ませる、小さな水晶の床でございます。夜、外した石をこの上に置いて、一日の揺れを清めてくださいませ。</p></div>
+<div class="gift"><h3><span class="nw">豊穣の祈り音</span><span class="nw">（ヒーリング音源）</span></h3><p class="val">通常 4,000円相当</p><p>眠る前や、お金の不安で心が揺れたときに聴いていただく音でございます。石を手に包んで聴くと、整えた心を思い出しやすくなります。</p></div></div>
+<div class="giftgroup"><p class="ghead">「実結」「天扉」「龍王」に</p><div class="gift"><h3>祈祷のご報告書</h3><p class="val">通常 6,980円相当</p><p>祈祷を終えたあとに、わたしに視えたことと、これからの過ごし方を、あなた様お一人に宛てた文章にしてお送りいたします。</p></div></div>
+<div class="giftgroup"><p class="ghead">「天扉」「龍王」に</p><div class="gift"><h3>霊視アフター鑑定（1回）</h3><p class="val">通常 6,980円相当</p><p>お仕事やお金のことで動きがあったときや、迷われたときに、ご質問を一つお送りくださいませ。わたしが改めて波動を視て、文章でお答えいたします。</p></div></div></section>
+<section aria-labelledby="d"><h2 id="d"><span class="en">VOICES</span><span class="nw">鑑定を受けた方からの</span><span class="nw">メッセージと、</span><span class="nw">さきからのひと言</span></h2>
+<div class="talks"><div class="talk"><p class="who">事業の売上に悩んでいた方</p><div class="from"><img src="images/voice1.jpg" alt="事業の売上に悩んでいた方からのメッセージ" loading="lazy"></div>
+<div class="reply"><img class="icon" src="images/saki_icon.jpg" alt="さき" width="44" height="44"><div class="rbody"><p class="rname">さきより</p><p class="bubble">人に任せること、ご縁を受け取ること。どちらも勇気のいることでございます。ご自分の動き方を見直されたことが、何よりの一歩になりました。</p></div></div></div><div class="talk"><p class="who">老後のお金が心配だった方</p><div class="from"><img src="images/voice2.jpg" alt="老後のお金が心配だった方からのメッセージ" loading="lazy"></div>
+<div class="reply"><img class="icon" src="images/saki_icon.jpg" alt="さき" width="44" height="44"><div class="rbody"><p class="rname">さきより</p><p class="bubble">何度も読み返してくださり、ありがとうございます。整えるのに、遅すぎるということはございません。</p></div></div></div><div class="talk"><p class="who">家計も仕事も不安だった方</p><div class="from"><img src="images/voice3.jpg" alt="家計も仕事も不安だった方からのメッセージ" loading="lazy"></div>
+<div class="reply"><img class="icon" src="images/saki_icon.jpg" alt="さき" width="44" height="44"><div class="rbody"><p class="rname">さきより</p><p class="bubble">焦りの正体が見えると、お金との向き合い方は静かに変わってまいります。守るお金と育てるお金、どちらも大切になさってくださいませ。</p></div></div></div><div class="talk"><p class="who">出費が続いていた方</p><div class="from"><img src="images/voice4.jpg" alt="出費が続いていた方からのメッセージ" loading="lazy"></div>
+<div class="reply"><img class="icon" src="images/saki_icon.jpg" alt="さき" width="44" height="44"><div class="rbody"><p class="rname">さきより</p><p class="bubble">耳の痛いこともお伝えいたしましたのに、まっすぐ受け取ってくださいましたね。そのお気持ちが、流れを整える力になります。</p></div></div></div><div class="talk"><p class="who">収入を増やしたかった方</p><div class="from"><img src="images/voice5.jpg" alt="収入を増やしたかった方からのメッセージ" loading="lazy"></div>
+<div class="reply"><img class="icon" src="images/saki_icon.jpg" alt="さき" width="44" height="44"><div class="rbody"><p class="rname">さきより</p><p class="bubble">おっしゃるとおり、すぐに大きく変わるものではございません。今やることが見えた、その手応えを大切になさってくださいませ。</p></div></div></div></div>
+<p class="disclaimer">※さきの鑑定を受けた方からのメッセージです。祈祷や金龍珠のご感想ではございません。感じ方や変化には個人差があります。</p></section>
+<section class="cta" aria-labelledby="e"><h2 id="e"><span class="en">HOW TO APPLY</span>お申し込み方法</h2>
+<p><span class="nw">ご希望のプラン名を、</span><span class="nw">さきのLINEに</span><span class="nw">ひと言お送りくださいませ。</span><br><span class="nw">お支払い方法を</span><span class="nw">ご案内いたします。</span><br><span class="nw">分割をご希望の方は、</span><span class="nw">「分割希望」と</span><span class="nw">添えてくださいませ。</span></p>
+<div class="copy" role="group" aria-label="プラン名をコピー"><button type="button" data-t="福灯の金龍珠">「福灯の金龍珠」をコピー</button><button type="button" data-t="実結の金龍珠＋金運覚醒祈祷">「実結の金龍珠」をコピー</button><button type="button" data-t="天扉の金龍珠＋金運覚醒・統合祈祷">「天扉の金龍珠」をコピー</button><button type="button" data-t="龍王の金龍珠＋金運覚醒・統合祈祷＋30日間チャット">「龍王の金龍珠」をコピー</button></div><p class="toast" id="toast" aria-live="polite"></p>
+<p class="small">特別価格は、<span class="nw">詳細をお送りしてから</span><span class="nw">24時間以内に</span><span class="nw">ご希望いただいた方に</span><span class="nw">限ります。</span><br>暮らしに必要なお金には手をつけず、決して無理のない範囲でお考えくださいませ。お見送りの場合も、どうぞお気になさらないでください。</p></section>
+</div></main>
+<footer>さき<br><span class="nw">本ページは、</span><span class="nw">本鑑定を受けた方にだけ</span><span class="nw">お送りしています。</span></footer>
+<script>
+document.querySelectorAll('.copy button').forEach(function(b){b.addEventListener('click',function(){
+var t=b.getAttribute('data-t'),o=document.getElementById('toast');
+function ok(){o.textContent='「'+t+'」をコピーしました。LINEに貼りつけてお送りくださいませ。';}
+function ng(){o.textContent='プラン名：'+t+'（長押しで選んでコピーしてくださいませ）';}
+try{navigator.clipboard.writeText(t).then(ok,ng);}catch(e){ng();}});});
+</script></body></html>
